@@ -1,0 +1,4 @@
+# app-ads.txt for Auto Raja (com.autoraja.game)
+# Hosted at: https://babu17stark-hue.github.io/app-ads.txt
+# The domain must match the "Developer website" on the Play listing.
+google.com, pub-5452430386028139, DIRECT, f08c47fec0942fa0
